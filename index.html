@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Di Studio | Servicios legales para startups, pymes y emprendedores en Panamá</title>
+<meta name="description" content="Di Studio: agente residente, consultas legales, trámites y litigios para startups, pymes y emprendedores en Panamá.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12151b;--ink2:#1d222b;--or:#e2622f;--or-osc:#b9471a;--fondo:#f6f4f0;--linea:#e5e1d9;--texto:#2a2f38;--gris:#5b6370;--sans:'Poppins',Arial,sans-serif;--cuerpo:'Source Sans 3',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--cuerpo);color:var(--texto);background:#fff;line-height:1.65;font-size:1.125rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--sans);line-height:1.18;color:var(--ink)}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:.9rem}
+.btn{display:inline-block;font-family:var(--sans);font-weight:600;font-size:.95rem;text-decoration:none;padding:.95rem 1.8rem;border-radius:4px;background:var(--or);color:#fff;transition:background .2s,transform .2s}
+.btn:hover{background:var(--or-osc);transform:translateY(-2px)}
+.btn.sec{background:transparent;border:2px solid rgba(255,255,255,.4)}
+.btn.sec:hover{background:transparent;border-color:var(--or)}
+.eti{font-family:var(--sans);font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--or);display:block;margin-bottom:.8rem}
+
+.top{background:var(--ink);color:#cfd4db;font-size:.88rem;padding:.55rem 0}
+.top .wrap{display:flex;justify-content:space-between;gap:.5rem 1.5rem;flex-wrap:wrap}
+.top a{text-decoration:none}.top a:hover{color:var(--or)}
+.top .r{display:flex;gap:1.5rem;flex-wrap:wrap}
+header{background:#fff;border-bottom:3px solid var(--or);position:sticky;top:0;z-index:30}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.6rem;padding-bottom:.6rem}
+header img{height:46px;width:auto;display:block}
+nav{display:flex;align-items:center;gap:1.7rem;font-family:var(--sans);font-size:.9rem;font-weight:500}
+nav a{text-decoration:none;color:var(--ink)}nav a:hover{color:var(--or)}
+nav .btn{color:#fff;padding:.65rem 1.3rem}nav .btn:hover{color:#fff}
+
+.hero{background:var(--ink);color:#d3d8df;position:relative;overflow:hidden;padding:6rem 0}
+.hero::before{content:"";position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;border:70px solid var(--or);opacity:.14;animation:gira 40s linear infinite}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:3.5rem;align-items:center;position:relative}
+.hero h1{color:#fff;font-size:clamp(2.1rem,4.8vw,3.5rem);margin-bottom:1.3rem}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero p.l{font-size:1.25rem;max-width:34em;margin-bottom:2.2rem}
+.btns{display:flex;gap:1rem;flex-wrap:wrap}
+.card-c{background:var(--ink2);border:1px solid rgba(255,255,255,.1);border-top:4px solid var(--or);padding:2rem 1.8rem;border-radius:6px}
+.card-c small{font-family:var(--sans);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#9aa3ae}
+.card-c ul{list-style:none;margin:1.1rem 0 1.4rem;font-size:1rem}
+.card-c li{padding:.3rem 0}
+.card-c a{text-decoration:none}.card-c li a:hover{color:var(--or)}
+
+/* numero con efecto contador */
+.odo{display:inline-flex;align-items:center;font-family:var(--sans);font-weight:700;font-variant-numeric:tabular-nums;line-height:1;text-decoration:none;color:#fff;cursor:pointer}
+.odo .d{display:inline-block;height:1em;width:.64em;overflow:hidden;text-align:center}
+.odo .c{display:block;transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.odo .c i{display:block;height:1em;line-height:1em;font-style:normal}
+.odo .sy{display:inline-block;padding:0 .04em;background:none;border:0;box-shadow:none;transform:none}
+.card-c .odo{font-size:clamp(1.7rem,3.2vw,2.1rem);margin-top:.6rem}
+.odo.g{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ink)}
+
+.cinta{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap;padding:.9rem 0;font-family:var(--sans);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem}
+.cinta div{display:inline-block;animation:cinta 30s linear infinite}
+.cinta span{margin:0 1.4rem}.cinta b{opacity:.55;font-weight:600}
+
+section{padding:5.5rem 0}
+.cab{max-width:42rem;margin-bottom:3rem}.cab p{color:var(--gris)}
+.fondo{background:var(--fondo)}
+.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.s{background:#fff;border:1px solid var(--linea);border-top:4px solid var(--ink);padding:2rem 1.5rem;transition:transform .25s,border-color .25s,box-shadow .25s}
+.s:hover{transform:translateY(-8px);border-top-color:var(--or);box-shadow:0 16px 30px rgba(18,21,27,.12)}
+.s .n{font-family:var(--sans);font-weight:700;font-size:2.2rem;color:var(--or);line-height:1;margin-bottom:1rem}
+.s h3{font-size:1.2rem;margin-bottom:.6rem}
+.s p{font-size:1rem;color:var(--gris)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.t{border-left:4px solid var(--or);padding-left:1.4rem}
+.t h3{font-size:1.25rem;margin-bottom:.5rem}.t p{color:var(--gris)}
+.oscuro{background:var(--ink);color:#d3d8df}
+.oscuro h2,.oscuro h3{color:#fff}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.dos p{margin-bottom:1rem}
+.punt{list-style:none;display:grid;gap:1rem}
+.punt li{background:var(--ink2);border-left:4px solid var(--or);padding:1.1rem 1.3rem}
+.punt strong{display:block;font-family:var(--sans);color:#fff;margin-bottom:.15rem}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;counter-reset:p}
+.paso{counter-increment:p;border-top:2px solid var(--linea);padding-top:1.3rem}
+.paso::before{content:counter(p,decimal-leading-zero);display:block;font-family:var(--sans);font-weight:700;font-size:2rem;color:var(--or);margin-bottom:.6rem}
+.paso h3{font-size:1.1rem;margin-bottom:.4rem}.paso p{font-size:1rem;color:var(--gris)}
+.contacto{text-align:center}
+.contacto p.l{color:var(--gris);margin-bottom:1.6rem}
+.mails{display:flex;gap:.6rem 2.2rem;justify-content:center;flex-wrap:wrap;margin:1.8rem 0 2rem;font-family:var(--sans);font-weight:600}
+.mails a{color:var(--or-osc);word-break:break-all}
+
+footer{background:var(--fondo);border-top:3px solid var(--or);font-size:.95rem;color:var(--gris)}
+.fg{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2.5rem;padding:3rem 0 2rem}
+footer img{height:44px;width:auto;margin-bottom:.8rem}
+footer h3{font-size:1rem;margin-bottom:.7rem}
+footer a{text-decoration:none}footer a:hover{color:var(--or)}
+.fb{border-top:1px solid var(--linea);padding:1.1rem 0;font-size:.85rem}
+
+.flota{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:.7rem;z-index:40}
+.flota a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--or);box-shadow:0 8px 20px rgba(0,0,0,.28);position:relative}
+.flota a.w{background:var(--ink)}
+.flota svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.flota a:not(.w)::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--or);animation:pulso 2s ease-out infinite}
+
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+
+.oscuro .odo.g{color:#fff}
+.inc{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.2rem;margin:2rem 0 2.4rem}
+.inc li{background:#fff;border:1px solid var(--linea);border-left:4px solid var(--or);padding:1.2rem 1.3rem 1.2rem 1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:transform .25s,box-shadow .25s}
+.inc li:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(18,21,27,.1)}
+.inc svg{flex:0 0 26px;width:26px;height:26px;margin-top:.15rem;fill:none;stroke:var(--or);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.incl{font-family:var(--sans);font-weight:700;font-size:1.3rem;color:var(--ink);display:flex;align-items:center;gap:.8rem}
+.incl::after{content:"";flex:1;height:2px;background:var(--linea)}
+.fsec{position:relative;overflow:hidden;background:radial-gradient(circle at 20% 10%,#1f2733,var(--ink) 60%)}
+.fsec .wrap{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:3.5rem;align-items:center}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:deriva 14s ease-in-out infinite}
+.blob.a{width:380px;height:380px;background:var(--or);right:-90px;top:-70px}
+.blob.b{width:300px;height:300px;background:#3b5a8a;left:-80px;bottom:-90px;animation-delay:-6s}
+@keyframes deriva{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,30px)}}
+.fsec .mails{justify-content:flex-start;margin:1.6rem 0 0;flex-direction:column;gap:.4rem}
+.fsec .mails a{color:#f3a37f}
+.fsec p.l{color:#c4cbd4;margin-bottom:1.4rem}
+.glass{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:2.2rem 2rem;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.glass h3{color:#fff;font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:600;margin-bottom:.4rem}
+.glass .sub{color:#d7dce3;font-size:1rem;margin-bottom:1.5rem}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.2rem}
+.fgrid .full{grid-column:1/-1}
+.glass label{display:block;font-family:var(--sans);font-weight:600;font-size:.95rem;color:#fff;margin-bottom:.4rem}
+.in{position:relative}
+.in svg{position:absolute;left:1rem;top:1.05rem;width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.9;pointer-events:none}
+.in input,.in textarea{width:100%;font:inherit;font-size:1rem;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);border-radius:14px;padding:.95rem 1rem .95rem 2.9rem}
+.in textarea{min-height:130px;resize:vertical}
+.in input::placeholder,.in textarea::placeholder{color:rgba(255,255,255,.62)}
+.in input:focus,.in textarea:focus{outline:none;border-color:var(--or);background:rgba(255,255,255,.18);box-shadow:0 0 0 3px rgba(226,98,47,.35)}
+.glass button{width:100%;margin-top:1.3rem;border:0;cursor:pointer;font-family:var(--sans);font-weight:700;font-size:1rem;color:#fff;background:var(--or);padding:1rem;border-radius:14px;transition:background .2s,transform .2s}
+.glass button:hover{background:var(--or-osc);transform:translateY(-2px)}
+.estado{margin-top:1rem;font-size:.95rem;color:#e8ecf1;min-height:1.4em}
+.estado a{color:#f3a37f}
+@media (max-width:980px){.fsec .wrap{grid-template-columns:1fr}}
+@media (max-width:600px){.fgrid{grid-template-columns:1fr}.glass{padding:1.6rem 1.2rem}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}.inc li,.glass button{transition:none}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes cinta{to{transform:translateX(-50%)}}
+@keyframes pulso{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+
+@media (max-width:980px){
+ .hero .wrap,.dos{grid-template-columns:1fr}
+ .serv,.pasos{grid-template-columns:repeat(2,1fr)}
+ .tres{grid-template-columns:1fr}
+ .fg{grid-template-columns:1fr 1fr}
+ header .wrap{flex-wrap:wrap}
+ nav{gap:1.1rem;font-size:.82rem;overflow-x:auto;max-width:100%;padding-bottom:.2rem}
+ .hero{padding:3.8rem 0}section{padding:3.8rem 0}
+}
+@media (max-width:600px){.serv,.pasos,.fg{grid-template-columns:1fr}.top .r{gap:.8rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero::before,.cinta div,.flota a::after{animation:none}.js .rv{opacity:1;transform:none;transition:none}.odo .c{transition:none}.s,.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+ <span>Edificio Vallarino, Piso M, Av. Ricardo Arango, Bella Vista, Ciudad de Panamá</span>
+ <div class="r"><a href="tel:+50766786569">+507-6678-6569</a><a href="mailto:info@distudiopanama.com">info@distudiopanama.com</a></div>
+</div></div>
+
+<header><div class="wrap">
+ <a href="#inicio" aria-label="Di Studio, inicio"><img src="logo.png" alt="Di Studio"></a>
+ <nav aria-label="Principal">
+  <a href="#servicios">Servicios</a><a href="#plan">Plan mensual</a><a href="#agente">Agente residente</a><a href="#proceso">Proceso</a>
+  <a class="btn" href="#contacto">Contacto</a>
+ </nav>
+</div></header>
+
+<main id="inicio">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="eti">Servicios legales · Panamá</span>
+  <h1>Respaldo legal ejecutivo para <em>startups, pymes y emprendedores.</em></h1>
+  <p class="l">Agente residente, consultas, trámites y litigios con atención directa, para que usted tome decisiones de negocio con seguridad jurídica.</p>
+  <div class="btns"><a class="btn" href="#contacto">Solicitar diagnóstico</a><a class="btn sec" href="#servicios">Ver servicios</a></div>
+ </div>
+ <aside class="card-c" aria-label="Contacto directo">
+  <small>Llámenos</small>
+  <a class="odo" href="tel:+50766786569" data-n="+507-6678-6569"></a>
+  <ul><li><a href="mailto:jocesar@distudiopanama.com">jocesar@distudiopanama.com</a></li><li><a href="mailto:info@distudiopanama.com">info@distudiopanama.com</a></li></ul>
+  <a class="btn" href="https://wa.me/50766786569" style="display:block;text-align:center">Escribir por WhatsApp</a>
+ </aside>
+</div></div>
+
+<div class="cinta" aria-hidden="true"><div>
+ <span>Startups</span><b>/</b><span>Pymes</span><b>/</b><span>Emprendedores</span><b>/</b><span>Agente residente</span><b>/</b><span>Consultas</span><b>/</b><span>Trámites</span><b>/</b><span>Litigios</span><b>/</b>
+ <span>Startups</span><b>/</b><span>Pymes</span><b>/</b><span>Emprendedores</span><b>/</b><span>Agente residente</span><b>/</b><span>Consultas</span><b>/</b><span>Trámites</span><b>/</b><span>Litigios</span><b>/</b>
+</div></div>
+
+<section id="servicios"><div class="wrap">
+ <div class="cab rv"><span class="eti">Servicios</span><h2>Cuatro áreas para acompañar a su empresa</h2><p>Desde la constitución y el cumplimiento hasta la defensa de sus intereses.</p></div>
+ <div class="serv">
+  <article class="s rv"><div class="n">01</div><h3>Agente residente</h3><p>Representación de su sociedad en Panamá como agente residente, con atención oportuna de lo que le corresponda recibir.</p></article>
+  <article class="s rv"><div class="n">02</div><h3>Consultas legales</h3><p>Orientación jurídica clara y práctica para decidir con respaldo antes de actuar.</p></article>
+  <article class="s rv"><div class="n">03</div><h3>Trámites</h3><p>Gestión de los trámites legales de su empresa, para que usted no pierda tiempo en procesos.</p></article>
+  <article class="s rv"><div class="n">04</div><h3>Litigios</h3><p>Representación y defensa de sus intereses cuando surge una controversia.</p></article>
+ </div>
+</div></section>
+
+<section id="clientes" class="fondo"><div class="wrap">
+ <div class="cab rv"><span class="eti">Para quién</span><h2>Pensado para quienes están construyendo</h2></div>
+ <div class="tres">
+  <div class="t rv"><h3>Startups</h3><p>Orden legal desde el inicio para crecer sin contratiempos.</p></div>
+  <div class="t rv"><h3>Pymes</h3><p>Un aliado legal para su operación diaria y sus decisiones importantes.</p></div>
+  <div class="t rv"><h3>Emprendedores</h3><p>Asesoría accesible para convertir su idea en un negocio protegido.</p></div>
+ </div>
+</div></section>
+
+<section id="plan" class="fondo"><div class="wrap"><div class="cab rv" style="margin-bottom:0"><span class="eti">Plan mensual</span><h2>Asesoría legal mensual para su empresa</h2><p>Acompañamiento legal continuo, con un equipo que conoce su negocio.</p></div>
+<div class="incl rv" style="margin-top:2.2rem">Incluye</div>
+<ul class="inc"><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg><span>Asesoría legal mensual en temas corporativos, comerciales y tributarios.</span></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg><span>Revisión y redacción de contratos laborales y comerciales (3 documentos al mes).</span></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg><span>Análisis preventivo de impuestos (ITBMS, retenciones, facturación).</span></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg><span>Preparación de actas y minutas de juntas directivas o accionistas.</span></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-7"/></svg><span>Reunión mensual de seguimiento con informe de riesgos y recomendaciones.</span></li></ul>
+<a class="btn" href="#contacto">Solicitar diagnóstico</a></div></section>
+
+<section id="agente" class="oscuro"><div class="wrap dos">
+ <div class="rv"><span class="eti">Agente residente</span><h2>Su sociedad, representada en Panamá</h2>
+  <p>Las sociedades constituidas en Panamá deben contar con un agente residente: un abogado o una firma de abogados en el país.</p>
+  <p>En Di Studio asumimos esa función y la acompañamos con asesoría legal para el resto de su empresa.</p>
+  <a class="btn" href="mailto:info@distudiopanama.com?subject=Agente%20residente">Consultar sobre agente residente</a></div>
+ <ul class="punt rv"><li><strong>Representación</strong>Su sociedad con presencia legal en Panamá.</li><li><strong>Atención directa</strong>Comunicación clara con su equipo.</li><li><strong>Respaldo integral</strong>Consultas, trámites y litigios en una sola firma.</li></ul>
+</div></section>
+
+<section id="proceso"><div class="wrap">
+ <div class="cab rv"><span class="eti">Proceso</span><h2>Cómo trabajamos</h2><p>Un camino claro desde su primer mensaje.</p></div>
+ <div class="pasos">
+  <div class="paso rv"><h3>Consulta</h3><p>Nos cuenta su caso o necesidad.</p></div>
+  <div class="paso rv"><h3>Análisis</h3><p>Evaluamos la situación y las opciones legales.</p></div>
+  <div class="paso rv"><h3>Gestión</h3><p>Ejecutamos el trámite o la estrategia acordada.</p></div>
+  <div class="paso rv"><h3>Seguimiento</h3><p>Le mantenemos informado hasta el cierre.</p></div>
+ </div>
+</div></section>
+
+<section id="contacto" class="oscuro fsec"><span class="blob a" aria-hidden="true"></span><span class="blob b" aria-hidden="true"></span>
+<div class="wrap">
+ <div class="rv"><span class="eti">Contacto</span><h2>Hablemos de su empresa</h2><p class="l">Llámenos o complete el formulario. Le responderemos a la brevedad.</p>
+ <a class="odo g" href="tel:+50766786569" data-n="+507-6678-6569"></a>
+ <div class="mails"><a href="mailto:jocesar@distudiopanama.com">jocesar@distudiopanama.com</a><a href="mailto:info@distudiopanama.com">info@distudiopanama.com</a></div></div>
+ <form id="form" class="glass rv" aria-labelledby="ft">
+  <h3 id="ft">Solicitar Diagnóstico</h3><p class="sub">Complete el formulario y nos pondremos en contacto con usted.</p>
+  <div class="fgrid">
+   <div><label for="nom">Nombre</label><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><input id="nom" name="nombre" type="text" placeholder="Su nombre" autocomplete="given-name" required></div></div>
+   <div><label for="ape">Apellido</label><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><input id="ape" name="apellido" type="text" placeholder="Su apellido" autocomplete="family-name" required></div></div>
+   <div><label for="tel">Número de Teléfono</label><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><input id="tel" name="telefono" type="tel" placeholder="+507-6000-0000" autocomplete="tel"></div></div>
+   <div><label for="cor">Correo electrónico</label><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><input id="cor" name="correo" type="email" placeholder="usted@correo.com" autocomplete="email" required></div></div>
+   <div class="full"><label for="msg">Mensaje</label><div class="in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><textarea id="msg" name="mensaje" placeholder="Cuéntenos más sobre sus necesidades..." required></textarea></div></div>
+  </div>
+  <button type="submit">Enviar Solicitud</button>
+  <p class="estado" id="estado" role="status" aria-live="polite"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><img src="logo.png" alt="Di Studio"><p>Servicios legales para startups, pymes y emprendedores.</p></div>
+  <div><h3>Di Studio</h3><p>RUC 25054320-3-2023 DV 30<br>Edificio Vallarino, Piso M,<br>Av. Ricardo Arango, Bella Vista,<br>Ciudad de Panamá</p></div>
+  <div><h3>Contacto</h3><p><a href="tel:+50766786569">+507-6678-6569</a><br><a href="mailto:jocesar@distudiopanama.com">jocesar@distudiopanama.com</a><br><a href="mailto:info@distudiopanama.com">info@distudiopanama.com</a></p></div>
+ </div>
+ <div class="fb">© <span id="anio">2026</span> Di Studio. Todos los derechos reservados.</div>
+</div></footer>
+
+<div class="flota">
+ <a class="w" href="https://wa.me/50766786569" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-.8-.4-1.600-1.200-2-2l.8-1-1-2z"/></svg></a>
+ <a href="tel:+50766786569" aria-label="Llamar al +507-6678-6569"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+document.getElementById('anio').textContent=new Date().getFullYear();
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* numero que "gira" como contador */
+function build(el){
+ var t=el.dataset.n;el.setAttribute('aria-label',t);el.innerHTML='';
+ var w=document.createElement('span');w.setAttribute('aria-hidden','true');w.style.display='inline-flex';
+ [].forEach.call(t,function(ch){
+  if(/\d/.test(ch)){var d=document.createElement('span');d.className='d';var c=document.createElement('span');c.className='c';c.dataset.v=ch;
+   for(var i=0;i<10;i++){var n=document.createElement('i');n.textContent=i;c.appendChild(n)}d.appendChild(c);w.appendChild(d)}
+  else{var s=document.createElement('span');s.className='sy';s.textContent=ch===' '?'\u00a0':ch;w.appendChild(s)}
+ });el.appendChild(w);
+}
+function run(el){
+ var cs=el.querySelectorAll('.c');
+ [].forEach.call(cs,function(c,i){
+  c.style.transition='none';c.style.transform='translateY(0)';void c.offsetWidth;
+  c.style.transition=reduce?'none':'transform '+(1.2+i*.12)+'s cubic-bezier(.2,.8,.2,1)';
+  c.style.transform='translateY(-'+(c.dataset.v)+'em)';
+ });
+}
+var odos=document.querySelectorAll('.odo');
+[].forEach.call(odos,function(el){build(el);
+ if(reduce){run(el)}
+ el.addEventListener('mouseenter',function(){run(el)});
+});
+/* aparicion al hacer scroll y arranque del contador */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+[].forEach.call(document.querySelectorAll('.rv'),function(el){io.observe(el)});
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target)}})},{threshold:.6});
+[].forEach.call(odos,function(el){io2.observe(el)});
+/* formulario: abre el correo del visitante con los datos ya escritos */
+document.getElementById('form').addEventListener('submit',function(e){
+ e.preventDefault();var f=e.target,g=function(n){return f.elements[n].value.trim()};
+ var cuerpo='Nombre: '+g('nombre')+' '+g('apellido')+'\nTeléfono: '+(g('telefono')||'No indicado')+'\nCorreo: '+g('correo')+'\n\nMensaje:\n'+g('mensaje');
+ location.href='mailto:info@distudiopanama.com?cc=jocesar@distudiopanama.com&subject='+encodeURIComponent('Solicitud de diagnóstico - '+g('nombre')+' '+g('apellido'))+'&body='+encodeURIComponent(cuerpo);
+ document.getElementById('estado').innerHTML='Se abrió su aplicación de correo con el mensaje listo para enviar. Si no se abrió, escríbanos a <a href="mailto:info@distudiopanama.com">info@distudiopanama.com</a>.';
+});
+
+</script>
+</body>
+</html>
